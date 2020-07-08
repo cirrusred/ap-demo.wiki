@@ -4,8 +4,8 @@ Here you will find resources used to deliver this project.
 
 
 ### Use Case and Solution:
-[Use Case](https://github.com/cirrusred/ap-demo/wiki/Queueable:-Use-Case)
-[Solution-Overview](https://github.com/cirrusred/ap-demo/wiki/Queueable:--Solution-Overview)
+* [Use Case](https://github.com/cirrusred/ap-demo/wiki/Queueable:-Use-Case)
+* [Solution-Overview](https://github.com/cirrusred/ap-demo/wiki/Queueable:--Solution-Overview)
 
 
 ### Resources
