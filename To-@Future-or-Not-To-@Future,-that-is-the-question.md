@@ -1,4 +1,3 @@
-# To @Future or Not To @Future, that is the question# 
 
 Salesforce has long has the ability to annotate a method, to designated it as an asynchronous process.  But more recently (since 2015), there has been a Queueable interface added.
 
